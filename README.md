@@ -136,3 +136,7 @@ IP 和账号地区长期不一致，会触发风控要求验证。要么用对�
 - [Telegram 账号购买指南](https://github.com/cointaboo/telegram-account-buy-guide) — 买号前该看什么、怎么验、哪些坑
 - [短信接码平台选择指南](https://github.com/cointaboo/sms-verification-guide) — 虚拟号、实体卡、长期续租怎么挑
 - [海外账号平台甄别指南](https://github.com/cointaboo/overseas-account-platform-guide) — 四类渠道怎么判断、小额试单怎么做
+
+---
+
+**原文与完整指南**：https://yuantou.one/guide/
